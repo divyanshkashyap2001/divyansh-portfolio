@@ -1,0 +1,43 @@
+[
+  {
+    "title": "Video AI Chatbot",
+    "status": "Personal project · In development",
+    "description": "A Flask web app that accepts video links, uses available YouTube transcripts, and helps users explore videos through summaries and follow-up questions.",
+    "stack": [
+      "Python",
+      "Flask",
+      "Ollama",
+      "yt-dlp",
+      "YouTube Transcript API"
+    ],
+    "repo_url": "",
+    "type": "AI / Python"
+  },
+  {
+    "title": "JARVIS N.E.O.",
+    "status": "Personal project · In development",
+    "description": "A personal AI assistant using Google Gemini for conversational Q&A, with MySQL-backed chat history.",
+    "stack": [
+      "Python",
+      "Flask",
+      "Gemini API",
+      "MySQL"
+    ],
+    "repo_url": "",
+    "type": "AI Assistant"
+  },
+  {
+    "title": "Personal Developer Portfolio",
+    "status": "Personal project",
+    "description": "The site you are viewing: a Flask portfolio with data-driven projects and photo galleries.",
+    "stack": [
+      "Python",
+      "Flask",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "repo_url": "",
+    "type": "Web"
+  }
+]
